@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Global | Private Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="dashboard">
+    <aside class="sidebar">
+        <div class="logo serif" onclick="location.href='index.html'">APEX <span>GLOBAL</span></div>
+        <nav class="sidebar-nav uppercase">
+            <a href="dashboard.html" class="side-link active"><span>01</span> Overview</a>
+            <a href="holdings.html" class="side-link"><span>02</span> Holdings</a>
+            <a href="strategy-ai.html" class="side-link"><span>03</span> Strategy AI</a>
+            <a href="wires.html" class="side-link"><span>04</span> Wires</a>
+            <a href="documents.html" class="side-link"><span>05</span> Documents</a>
+            <a href="consult.html" class="side-link"><span>06</span> Consult Advisor</a>
+        </nav>
+    </aside>
+    <main class="main-content">
+        <header style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 80px;">
+            <div>
+                <h1 class="serif" style="font-size: 3rem;">Evening, <span id="user-name">Alin</span></h1>
+                <p style="color: var(--text-muted);">Zurich • Central Standard Time</p>
+            </div>
+            <div style="text-align: right;">
+                <label class="uppercase" style="color: var(--gold); font-size: 0.8rem;">Total Liquid Net Worth</label>
+                <div class="serif" style="font-size: 4rem; line-height: 1;">$124,502,000.82</div>
+            </div>
+        </header>
+        <section class="stat-grid">
+            <div class="card" style="border-left: 3px solid var(--gold);">
+                <label class="uppercase">Treasury (...9042)</label>
+                <h2 class="serif">$42,850,000</h2>
+                <p class="uppercase" style="font-size: 0.7rem; color: #4ade80;">Liquidity Buffer: Optimal</p>
+            </div>
+            <div class="card">
+                <label class="uppercase">Private Equity</label>
+                <h2 class="serif">$68,200,000</h2>
+                <p class="uppercase" style="font-size: 0.7rem; color: var(--gold);">Unrealized Gain: +18.4%</p>
+            </div>
+            <div class="card">
+                <label class="uppercase">ESG Index</label>
+                <h2 class="serif">98.4/100</h2>
+                <p class="uppercase" style="font-size: 0.7rem; color: var(--text-muted);">Sustainability: Excellent</p>
+            </div>
+        </section>
+        <section style="margin-top: 80px;">
+            <h3 class="serif" style="font-size: 2rem; margin-bottom: 30px;">Recent Capital Movements</h3>
+            <div id="movement-list">
+                <!-- Data injected by JS -->
+            </div>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>

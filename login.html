@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Global | Secure Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="auth-wrap">
+    <div class="auth-card">
+        <h2 class="serif uppercase" style="margin-bottom: 30px;">Apex <span style="color:var(--gold)">Global</span></h2>
+        <p class="uppercase" style="font-size: 0.7rem; color: var(--gold); margin-bottom: 40px; letter-spacing: 3px;">Secure Terminal Access</p>
+        
+        <form id="login-entry">
+            <div class="form-group">
+                <label class="uppercase">Elite Credential / Email</label>
+                <input type="email" value="alin@apex-global.com" required>
+            </div>
+            <div class="form-group">
+                <label class="uppercase">Security Hash</label>
+                <input type="password" value="password123" required>
+            </div>
+            <button type="submit" class="btn btn-gold" style="width: 100%; border: none; cursor: pointer;">Initialize Entry</button>
+        </form>
+        
+        <p style="margin-top: 30px; font-size: 0.8rem; color: var(--text-muted);">
+            Forgot credentials? <a href="consult.html" style="color: var(--gold); text-decoration: none;">Contact Advisor</a>
+        </p>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

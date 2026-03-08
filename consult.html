@@ -1,0 +1,19 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><title>Apex Global | Consult Advisor</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body class="auth-wrap">
+    <div class="auth-card" style="width: 500px;">
+        <h2 class="serif uppercase" style="margin-bottom: 20px;">Consult Advisor</h2>
+        <p style="margin-bottom: 40px; color: var(--text-muted);">Request a private consultation with our lead strategist in Zurich.</p>
+        <form onsubmit="alert('Consultation request sent.'); location.href='index.html'; return false;">
+            <div class="form-group"><label class="uppercase">Full Name</label><input type="text" required></div>
+            <div class="form-group"><label class="uppercase">Preferred Contact Time</label><input type="text" placeholder="e.g. 10:00 AM Zurich Time" required></div>
+            <button class="btn btn-gold" style="width: 100%; border: none; cursor: pointer;">Submit Request</button>
+        </form>
+    </div>
+</body>
+</html>
